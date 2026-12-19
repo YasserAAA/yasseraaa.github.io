@@ -1,0 +1,5 @@
+defaults:
+  - values:
+      title: Fath Pages
+      description: Fath Pages.
+      direction: rtl
