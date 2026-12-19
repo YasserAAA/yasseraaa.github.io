@@ -1,8 +1,11 @@
 <!doctype html>
-<html dir="auto">
+<html lang="{{ page.lang | default: site.lang | default: 'at' }}" dir="{{ page.dir | default: 'rtl' }}">
   <head>
     <meta charset="utf-8">
     <title>{{ page.title }}</title>
+    <style>
+      html[dir="rtl"] { text-align: right; }
+    </style>
   </head>
   <body>
     {{ content }}
