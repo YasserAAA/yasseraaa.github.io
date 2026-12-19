@@ -6,3 +6,7 @@ defaults:
       title: SiteCom.Top Pages
       description: General Pages.
       direction: rtl
+  - scope:
+      path: "fath/plan"
+    values:
+      title: Fath Pages
