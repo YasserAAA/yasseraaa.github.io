@@ -1,5 +1,5 @@
 ---
 lang: en
-dir: ltr
+direction: ltr
 ---
 # yasseraaa.github.io

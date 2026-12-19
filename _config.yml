@@ -5,3 +5,4 @@ defaults:
       layout: default
       title: SiteCom.Top Pages
       description: General Pages.
+      direction: rtl
